@@ -5,9 +5,9 @@
 
 <!--<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mudit1234sinha" alt="mudit1234sinha" /></a> </p> -->
 
-- 🔭 Currently working on Machine Learning, Predictive Analytics & AI-powered applications**
+- 🔭 Currently working on Machine Learning, Predictive Analytics & AI-powered applications
 
-- 🧠 Experienced in Generative AI, LLMs, RAG, GraphRAG, Agentic AI & Time Series Forecasting**
+- 🧠 Experienced in Generative AI, LLMs, RAG, GraphRAG, Agentic AI & Time Series Forecasting
 
 - 👨‍💻 All of my projects are available at [https://octoprofile.vercel.app/user?id=Mudit1234Sinha](https://octoprofile.vercel.app/user?id=Mudit1234Sinha)
 
