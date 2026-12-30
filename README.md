@@ -1,21 +1,25 @@
 <h1 align="center">Hi 👋, I'm Mudit Sinha</h1>
-<h3 align="center">ML and Deep Learning Enthusiast</h3>
+<h3 align="center">AI/ML Engineer passionate about building intelligent, scalable AI solutions</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mudit1234sinha&label=Profile%20views&color=0e75b6&style=flat" alt="mudit1234sinha" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mudit1234sinha" alt="mudit1234sinha" /></a> </p>
 
-- 🔭 I’m currently working on **Disease Prediction Model**
+- 🔭 Currently working on Machine Learning, Predictive Analytics & AI-powered applications**
 
-- 🌱 I’m currently learning **OpenCV, Ethical Hacking**
+- 🧠 Experienced in Generative AI, LLMs, RAG, GraphRAG, Agentic AI & Time Series Forecasting**
 
 - 👨‍💻 All of my projects are available at [https://octoprofile.vercel.app/user?id=Mudit1234Sinha](https://octoprofile.vercel.app/user?id=Mudit1234Sinha)
 
-- 💬 Ask me about **ML, Deep Learning, GUI(Python)**
+- ⚙️ Working with Python, LangChain, LangGraph, FastAPI, OpenAI, AWS Bedrock, Neo4j & Qdrant
+
+- 🤖 Interested in AI Agents, Multi-Agent Systems, LLM Orchestration & Applied Machine Learning
+
+- 💬 Ask me about **Python, Machine Learning, Time-Series Forecasting, GenAI, RAG & AI Engineering**
 
 - 📫 How to reach me **muditsinha4899@gmail.com**
 
-- ⚡ Fun fact **I love reading and exploring things**
+- ⚡ Fun fact **I love reading, exploring new technologies, and turning ideas into working solutions**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
