@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mudit1234sinha&label=Profile%20views&color=0e75b6&style=flat" alt="mudit1234sinha" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mudit1234sinha" alt="mudit1234sinha" /></a> </p>
+<!--<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mudit1234sinha" alt="mudit1234sinha" /></a> </p> -->
 
 - 🔭 Currently working on Machine Learning, Predictive Analytics & AI-powered applications**
 
